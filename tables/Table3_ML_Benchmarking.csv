@@ -1,0 +1,5 @@
+Model,Mean ROC AUC,Mean AP,Mean PPV@25 (%),Mean Brier Score
+Equal-Weight Composite Index,0.999,0.996,97.7,—
+Regularized Logistic Regression (L2),0.998,0.994,97.0,0.022
+Random Forest Classifier,0.986,0.973,92.3,0.046
+Gradient Boosted Decision Trees,0.986,0.970,91.3,0.041
