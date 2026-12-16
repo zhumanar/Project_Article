@@ -36,5 +36,4 @@ jupyter notebook reproduce_analysis_EN.ipynb
 
 If you use this code or simulation framework in your research, please cite the accompanying manuscript:
 
-> [Author 1], [Author 2], & [Author 3]. (2026). Data-Driven Early Identification of At-Risk Students in University Physical Education: A Longitudinal Learning Analytics and Adaptive Retesting Simulation Study. *Education and Information Technologies* (Manuscript submitted for publication).
-![Uploading image.png…]()
+Temirova, A. K., Nurtazina, K. B., Zhumakhanova, A. S., & Karymsakova, A. E. (2026). Data-Driven Early Identification of At-Risk Students in University Physical Education: A Longitudinal Learning Analytics and Adaptive Retesting Simulation Study. Education and Information Technologies (Manuscript submitted for publication).
